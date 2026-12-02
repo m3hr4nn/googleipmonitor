@@ -1,5 +1,5 @@
 # Google IP Ranges - MikroTik RouterOS
-# Generated: 2026-12-01 05:14:25 UTC
+# Generated: 2026-12-02 00:31:46 UTC
 
 # Create address list
 /ip firewall address-list

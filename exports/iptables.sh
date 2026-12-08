@@ -1,6 +1,6 @@
 #!/bin/bash
 # Google IP Ranges - iptables rules
-# Generated: 2026-12-08 05:49:24 UTC
+# Generated: 2026-12-08 17:16:33 UTC
 # Allow incoming traffic from Google IPs
 
 # IPv4 Rules
@@ -630,6 +630,9 @@ iptables -A INPUT -s 34.183.170.0/24 -j ACCEPT
 iptables -A INPUT -s 34.183.171.0/24 -j ACCEPT
 iptables -A INPUT -s 34.183.172.0/23 -j ACCEPT
 iptables -A INPUT -s 34.183.174.0/24 -j ACCEPT
+iptables -A INPUT -s 34.183.175.0/24 -j ACCEPT
+iptables -A INPUT -s 34.183.176.0/24 -j ACCEPT
+iptables -A INPUT -s 34.183.177.0/24 -j ACCEPT
 iptables -A INPUT -s 34.183.2.0/24 -j ACCEPT
 iptables -A INPUT -s 34.183.20.128/25 -j ACCEPT
 iptables -A INPUT -s 34.183.21.0/24 -j ACCEPT
@@ -713,6 +716,9 @@ iptables -A INPUT -s 34.184.168.0/23 -j ACCEPT
 iptables -A INPUT -s 34.184.170.0/24 -j ACCEPT
 iptables -A INPUT -s 34.184.171.0/24 -j ACCEPT
 iptables -A INPUT -s 34.184.172.0/23 -j ACCEPT
+iptables -A INPUT -s 34.184.174.0/24 -j ACCEPT
+iptables -A INPUT -s 34.184.175.0/24 -j ACCEPT
+iptables -A INPUT -s 34.184.176.0/24 -j ACCEPT
 iptables -A INPUT -s 34.184.2.0/24 -j ACCEPT
 iptables -A INPUT -s 34.184.22.0/24 -j ACCEPT
 iptables -A INPUT -s 34.184.23.0/24 -j ACCEPT
@@ -821,7 +827,10 @@ iptables -A INPUT -s 34.4.104.0/21 -j ACCEPT
 iptables -A INPUT -s 34.4.128.0/18 -j ACCEPT
 iptables -A INPUT -s 34.4.16.0/22 -j ACCEPT
 iptables -A INPUT -s 34.4.192.0/24 -j ACCEPT
+iptables -A INPUT -s 34.4.196.0/22 -j ACCEPT
+iptables -A INPUT -s 34.4.200.0/21 -j ACCEPT
 iptables -A INPUT -s 34.4.208.0/20 -j ACCEPT
+iptables -A INPUT -s 34.4.224.0/19 -j ACCEPT
 iptables -A INPUT -s 34.4.24.0/22 -j ACCEPT
 iptables -A INPUT -s 34.4.28.0/22 -j ACCEPT
 iptables -A INPUT -s 34.4.32.0/20 -j ACCEPT
@@ -840,6 +849,7 @@ iptables -A INPUT -s 34.47.128.0/17 -j ACCEPT
 iptables -A INPUT -s 34.47.64.0/18 -j ACCEPT
 iptables -A INPUT -s 34.48.0.0/16 -j ACCEPT
 iptables -A INPUT -s 34.49.0.0/16 -j ACCEPT
+iptables -A INPUT -s 34.5.0.0/20 -j ACCEPT
 iptables -A INPUT -s 34.50.0.0/18 -j ACCEPT
 iptables -A INPUT -s 34.50.144.0/20 -j ACCEPT
 iptables -A INPUT -s 34.50.160.0/19 -j ACCEPT

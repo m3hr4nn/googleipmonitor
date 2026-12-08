@@ -182,7 +182,7 @@
       1294,
       1294,
       1294,
-      1294
+      1304
     ],
     "ipv4_counts": [
       1130,
@@ -274,7 +274,7 @@
       1183,
       1183,
       1183,
-      1183
+      1193
     ],
     "ipv6_counts": [
       110,
@@ -458,7 +458,7 @@
       0,
       0,
       0,
-      0
+      10
     ],
     "daily_removed": [
       0,
@@ -559,14 +559,14 @@
       "start": "2026-09-10",
       "end": "2026-12-08"
     },
-    "current_total": 1294,
-    "current_ipv4": 1183,
+    "current_total": 1304,
+    "current_ipv4": 1193,
     "current_ipv6": 111,
-    "total_growth": 54,
-    "avg_daily_change": 1.2
+    "total_growth": 64,
+    "avg_daily_change": 1.3111111111111111
   },
   "metadata": {
-    "exported_at": "2026-12-08T05:49:24.090057",
+    "exported_at": "2026-12-08T17:16:33.530327",
     "service": "ChartExportService",
     "version": "1.1.0",
     "format": "json"

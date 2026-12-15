@@ -1,6 +1,6 @@
 #!/bin/bash
 # Google IP Ranges - iptables rules
-# Generated: 2026-12-14 09:12:01 UTC
+# Generated: 2026-12-15 08:59:20 UTC
 # Allow incoming traffic from Google IPs
 
 # IPv4 Rules

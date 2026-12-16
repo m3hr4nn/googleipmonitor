@@ -1,6 +1,6 @@
 #!/bin/bash
 # Google IP Ranges - iptables rules
-# Generated: 2026-12-15 08:59:20 UTC
+# Generated: 2026-12-16 04:05:30 UTC
 # Allow incoming traffic from Google IPs
 
 # IPv4 Rules
@@ -633,6 +633,9 @@ iptables -A INPUT -s 34.183.174.0/24 -j ACCEPT
 iptables -A INPUT -s 34.183.175.0/24 -j ACCEPT
 iptables -A INPUT -s 34.183.176.0/24 -j ACCEPT
 iptables -A INPUT -s 34.183.177.0/24 -j ACCEPT
+iptables -A INPUT -s 34.183.178.0/24 -j ACCEPT
+iptables -A INPUT -s 34.183.184.0/21 -j ACCEPT
+iptables -A INPUT -s 34.183.192.0/20 -j ACCEPT
 iptables -A INPUT -s 34.183.2.0/24 -j ACCEPT
 iptables -A INPUT -s 34.183.20.128/25 -j ACCEPT
 iptables -A INPUT -s 34.183.21.0/24 -j ACCEPT
@@ -719,6 +722,9 @@ iptables -A INPUT -s 34.184.172.0/23 -j ACCEPT
 iptables -A INPUT -s 34.184.174.0/24 -j ACCEPT
 iptables -A INPUT -s 34.184.175.0/24 -j ACCEPT
 iptables -A INPUT -s 34.184.176.0/24 -j ACCEPT
+iptables -A INPUT -s 34.184.177.0/24 -j ACCEPT
+iptables -A INPUT -s 34.184.184.0/21 -j ACCEPT
+iptables -A INPUT -s 34.184.192.0/20 -j ACCEPT
 iptables -A INPUT -s 34.184.2.0/24 -j ACCEPT
 iptables -A INPUT -s 34.184.22.0/24 -j ACCEPT
 iptables -A INPUT -s 34.184.23.0/24 -j ACCEPT

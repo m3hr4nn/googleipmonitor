@@ -1,5 +1,5 @@
 # Google IP Ranges - MikroTik RouterOS
-# Generated: 2026-12-15 08:59:20 UTC
+# Generated: 2026-12-16 04:05:30 UTC
 
 # Create address list
 /ip firewall address-list
@@ -632,6 +632,9 @@ add list=google-ips address=34.183.174.0/24 comment="Google IPv4"
 add list=google-ips address=34.183.175.0/24 comment="Google IPv4"
 add list=google-ips address=34.183.176.0/24 comment="Google IPv4"
 add list=google-ips address=34.183.177.0/24 comment="Google IPv4"
+add list=google-ips address=34.183.178.0/24 comment="Google IPv4"
+add list=google-ips address=34.183.184.0/21 comment="Google IPv4"
+add list=google-ips address=34.183.192.0/20 comment="Google IPv4"
 add list=google-ips address=34.183.2.0/24 comment="Google IPv4"
 add list=google-ips address=34.183.20.128/25 comment="Google IPv4"
 add list=google-ips address=34.183.21.0/24 comment="Google IPv4"
@@ -718,6 +721,9 @@ add list=google-ips address=34.184.172.0/23 comment="Google IPv4"
 add list=google-ips address=34.184.174.0/24 comment="Google IPv4"
 add list=google-ips address=34.184.175.0/24 comment="Google IPv4"
 add list=google-ips address=34.184.176.0/24 comment="Google IPv4"
+add list=google-ips address=34.184.177.0/24 comment="Google IPv4"
+add list=google-ips address=34.184.184.0/21 comment="Google IPv4"
+add list=google-ips address=34.184.192.0/20 comment="Google IPv4"
 add list=google-ips address=34.184.2.0/24 comment="Google IPv4"
 add list=google-ips address=34.184.22.0/24 comment="Google IPv4"
 add list=google-ips address=34.184.23.0/24 comment="Google IPv4"

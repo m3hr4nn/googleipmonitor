@@ -1,5 +1,5 @@
 ! Google IP Ranges - Cisco ACL
-! Generated: 2026-12-15 08:59:20 UTC
+! Generated: 2026-12-16 04:05:30 UTC
 !
 ip access-list extended GOOGLE-IPS-V4
  permit ip 104.154.0.0 0.1.255.255 any
@@ -631,6 +631,9 @@ ip access-list extended GOOGLE-IPS-V4
  permit ip 34.183.175.0 0.0.0.255 any
  permit ip 34.183.176.0 0.0.0.255 any
  permit ip 34.183.177.0 0.0.0.255 any
+ permit ip 34.183.178.0 0.0.0.255 any
+ permit ip 34.183.184.0 0.0.7.255 any
+ permit ip 34.183.192.0 0.0.15.255 any
  permit ip 34.183.2.0 0.0.0.255 any
  permit ip 34.183.20.128 0.0.0.127 any
  permit ip 34.183.21.0 0.0.0.255 any
@@ -717,6 +720,9 @@ ip access-list extended GOOGLE-IPS-V4
  permit ip 34.184.174.0 0.0.0.255 any
  permit ip 34.184.175.0 0.0.0.255 any
  permit ip 34.184.176.0 0.0.0.255 any
+ permit ip 34.184.177.0 0.0.0.255 any
+ permit ip 34.184.184.0 0.0.7.255 any
+ permit ip 34.184.192.0 0.0.15.255 any
  permit ip 34.184.2.0 0.0.0.255 any
  permit ip 34.184.22.0 0.0.0.255 any
  permit ip 34.184.23.0 0.0.0.255 any

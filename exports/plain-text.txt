@@ -1,5 +1,5 @@
 Google IP Ranges - Plain Text
-Generated: 2026-12-19 23:36:51 UTC
+Generated: 2026-12-20 02:31:05 UTC
 Total IPv4: 1199
 Total IPv6: 111
 

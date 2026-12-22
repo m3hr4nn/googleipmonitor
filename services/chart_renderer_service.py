@@ -23,11 +23,11 @@ class ChartRendererService:
     def __init__(self):
         self.chartjs_cdn = "https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"
 
-    def render_canvas(self, chart_id: str, height: str = "400px") -> str:
+    def render_canvas(self, chart_id: str, height: str = "400px", label: str = "Telemetry chart") -> str:
         """Generate HTML canvas element for a chart"""
         return f'''
         <div class="chart-container" style="position: relative; height: {height}; margin-bottom: 32px;">
-            <canvas id="{chart_id}"></canvas>
+            <canvas id="{chart_id}" role="img" aria-label="{label}"></canvas>
         </div>
         '''
 
@@ -65,19 +65,28 @@ class ChartRendererService:
 
     def render_line_chart(self, config: Dict) -> str:
         """Render line chart (IP growth over time)"""
-        canvas = self.render_canvas('lineChart', height='400px')
+        canvas = self.render_canvas(
+            'lineChart', height='400px',
+            label='Line chart of total, IPv4 and IPv6 IP range counts over time'
+        )
         script = self.render_chart_script('lineChart', config)
         return canvas + script
 
     def render_bar_chart(self, config: Dict) -> str:
         """Render bar chart (daily changes)"""
-        canvas = self.render_canvas('barChart', height='350px')
+        canvas = self.render_canvas(
+            'barChart', height='350px',
+            label='Bar chart of daily added and removed IP ranges over the last 30 days'
+        )
         script = self.render_chart_script('barChart', config)
         return canvas + script
 
     def render_pie_chart(self, config: Dict) -> str:
         """Render pie chart (IPv4 vs IPv6 distribution)"""
-        canvas = self.render_canvas('pieChart', height='320px')
+        canvas = self.render_canvas(
+            'pieChart', height='320px',
+            label='Doughnut chart of IPv4 versus IPv6 range distribution'
+        )
         script = self.render_chart_script('pieChart', config)
         return canvas + script
 
@@ -105,10 +114,10 @@ class ChartRendererService:
         <section class="charts-section" id="analytics">
             <div class="section-header">
                 <div>
-                    <span class="section-kicker">Trend intelligence</span>
-                    <h2>Historical analytics</h2>
+                    <span class="section-kicker">// 02 // telemetry</span>
+                    <h2>Historical telemetry</h2>
                 </div>
-                <span class="badge">{date_range.get('start', 'N/A')} to {date_range.get('end', 'N/A')} • {total_points} data points</span>
+                <span class="badge">{date_range.get('start', 'N/A')} → {date_range.get('end', 'N/A')} · {total_points} points</span>
             </div>
 
             <div class="chart-grid">
@@ -135,11 +144,11 @@ class ChartRendererService:
                     <span class="value">{summary.get('avg_daily_change', 0):.2f}</span>
                 </div>
                 <div class="summary-stat">
-                    <span class="label">Current IPv4</span>
+                    <span class="label">IPv4 Node Count</span>
                     <span class="value">{summary.get('current_ipv4', 0):,}</span>
                 </div>
                 <div class="summary-stat">
-                    <span class="label">Current IPv6</span>
+                    <span class="label">IPv6 Node Count</span>
                     <span class="value">{summary.get('current_ipv6', 0):,}</span>
                 </div>
             </div>

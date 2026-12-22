@@ -27,20 +27,20 @@ class ChartConfigService:
         self.config_dir = config_dir
         self.config_cache_file = os.path.join(cache_dir, 'chart_configs.json')
 
-        # Glassmorphism dark theme colors (matching styles.css)
+        # Cyberpunk neon theme colors (matching styles.css)
         self.theme = {
-            'bg_primary': '#080b17',
-            'bg_secondary': '#101527',
-            'bg_tertiary': '#1b2441',
-            'accent_blue': '#8da7ff',
-            'accent_green': '#7fe0b0',
-            'accent_red': '#ff8d9b',
-            'accent_yellow': '#ffd580',
-            'accent_purple': '#c7a6ff',
-            'text_primary': '#f3f5ff',
-            'text_secondary': '#9ca6c4',
-            'border_color': '#46527a',
-            'grid_color': '#46527a55'
+            'bg_primary': '#05060d',
+            'bg_secondary': '#0a1020',
+            'bg_tertiary': '#0e1830',
+            'accent_blue': '#00f0ff',
+            'accent_green': '#3dff9a',
+            'accent_red': '#ff4d7d',
+            'accent_yellow': '#ffe45e',
+            'accent_purple': '#ff3bd4',
+            'text_primary': '#e8f6ff',
+            'text_secondary': '#93a9c4',
+            'border_color': '#00f0ff66',
+            'grid_color': '#00f0ff1f'
         }
 
     def get_theme_colors(self) -> Dict:
@@ -52,13 +52,16 @@ class ChartConfigService:
         return {
             'responsive': True,
             'maintainAspectRatio': False,
+            'font': {
+                'family': "'JetBrains Mono', monospace"
+            },
             'plugins': {
                 'legend': {
                     'labels': {
                         'color': self.theme['text_primary'],
                         'font': {
-                            'family': "'Manrope', sans-serif",
-                            'size': 12
+                            'family': "'JetBrains Mono', monospace",
+                            'size': 11
                         },
                         'padding': 15,
                         'usePointStyle': True
@@ -165,8 +168,9 @@ class ChartConfigService:
                         'text': 'IP Range Growth Over Time',
                         'color': self.theme['text_primary'],
                         'font': {
-                            'size': 16,
-                            'weight': '500'
+                            'family': "'Orbitron', sans-serif",
+                            'size': 14,
+                            'weight': 700
                         },
                         'padding': 20
                     }
@@ -243,8 +247,9 @@ class ChartConfigService:
                         'text': 'Daily IP Range Changes (Last 30 Days)',
                         'color': self.theme['text_primary'],
                         'font': {
-                            'size': 16,
-                            'weight': '500'
+                            'family': "'Orbitron', sans-serif",
+                            'size': 14,
+                            'weight': 700
                         },
                         'padding': 20
                     }
@@ -301,8 +306,9 @@ class ChartConfigService:
                         'text': 'IPv4 vs IPv6 Distribution',
                         'color': self.theme['text_primary'],
                         'font': {
-                            'size': 16,
-                            'weight': '500'
+                            'family': "'Orbitron', sans-serif",
+                            'size': 14,
+                            'weight': 700
                         },
                         'padding': 20
                     },
@@ -334,7 +340,7 @@ class ChartConfigService:
                 'generated_at': datetime.now().isoformat(),
                 'service': 'ChartConfigService',
                 'version': '1.1.0',
-                'theme': 'glass-dark'
+                'theme': 'cyberpunk-neon'
             }
         }
 

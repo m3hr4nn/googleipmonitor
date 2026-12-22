@@ -11,22 +11,22 @@ def utc_timestamp():
 
 class FirewallRulesGenerator:
     EXPORT_CARDS = [
-        ('iptables.sh', 'iptables + ipset', 'Linux firewall rules with O(1) ipset lookups', '🐧', 'Download .sh'),
-        ('nftables.conf', 'nftables', 'Linux nftables sets and rules', '🐧', 'Download .conf'),
-        ('ufw-rules.sh', 'UFW', 'Ubuntu/Debian Uncomplicated Firewall rules', '🛡️', 'Download .sh'),
-        ('aws-security-group.json', 'AWS Security Group', 'Amazon Web Services (60-rule default quota applies)', '☁️', 'Download .json'),
-        ('aws-waf-ipset-v4.json', 'AWS WAF IP Set (IPv4)', 'WAFv2 IP set, up to 10,000 CIDRs', '☁️', 'Download .json'),
-        ('aws-waf-ipset-v6.json', 'AWS WAF IP Set (IPv6)', 'WAFv2 IP set, up to 10,000 CIDRs', '☁️', 'Download .json'),
-        ('azure-nsg.json', 'Azure NSG', 'Grouped NSG rules using sourceAddressPrefixes', '🔷', 'Download .json'),
-        ('cloudflare-list.json', 'Cloudflare IP List', 'Custom IP list payload for the Lists API', '🧡', 'Download .json'),
-        ('cisco-acl.txt', 'Cisco ACL', 'Cisco IOS access lists', '🌐', 'Download .txt'),
-        ('pfsense-alias.txt', 'pfSense', 'pfSense firewall alias', '🛡️', 'Download .txt'),
-        ('mikrotik.rsc', 'MikroTik', 'RouterOS address-list script', '🔧', 'Download .rsc'),
-        ('terraform.tf', 'Terraform', 'Reusable locals with IPv4/IPv6 CIDR lists', '🏗️', 'Download .tf'),
-        ('ansible-playbook.yml', 'Ansible', 'Playbook that deploys an nftables table', '⚙️', 'Download .yml'),
-        ('plain-text.txt', 'Plain Text', 'Simple text list', '📄', 'Download .txt'),
-        ('export.csv', 'CSV', 'Comma-separated values', '📊', 'Download .csv'),
-        ('export.json', 'JSON', 'Structured JSON data', '📦', 'Download .json'),
+        ('iptables.sh', 'iptables + ipset', 'Linux firewall rules with O(1) ipset lookups', '>_', 'Download .sh'),
+        ('nftables.conf', 'nftables', 'Linux nftables sets and rules', '{nft}', 'Download .conf'),
+        ('ufw-rules.sh', 'UFW', 'Ubuntu/Debian Uncomplicated Firewall rules', '[ufw]', 'Download .sh'),
+        ('aws-security-group.json', 'AWS Security Group', 'Amazon Web Services (60-rule default quota applies)', 'AWS:SG', 'Download .json'),
+        ('aws-waf-ipset-v4.json', 'AWS WAF IP Set (IPv4)', 'WAFv2 IP set, up to 10,000 CIDRs', 'WAF4', 'Download .json'),
+        ('aws-waf-ipset-v6.json', 'AWS WAF IP Set (IPv6)', 'WAFv2 IP set, up to 10,000 CIDRs', 'WAF6', 'Download .json'),
+        ('azure-nsg.json', 'Azure NSG', 'Grouped NSG rules using sourceAddressPrefixes', 'AZ:NS', 'Download .json'),
+        ('cloudflare-list.json', 'Cloudflare IP List', 'Custom IP list payload for the Lists API', 'CF:IP', 'Download .json'),
+        ('cisco-acl.txt', 'Cisco ACL', 'Cisco IOS access lists', 'IOS', 'Download .txt'),
+        ('pfsense-alias.txt', 'pfSense', 'pfSense firewall alias', 'PF', 'Download .txt'),
+        ('mikrotik.rsc', 'MikroTik', 'RouterOS address-list script', 'MTK', 'Download .rsc'),
+        ('terraform.tf', 'Terraform', 'Reusable locals with IPv4/IPv6 CIDR lists', 'TF', 'Download .tf'),
+        ('ansible-playbook.yml', 'Ansible', 'Playbook that deploys an nftables table', 'ANS', 'Download .yml'),
+        ('plain-text.txt', 'Plain Text', 'Simple text list', 'TXT', 'Download .txt'),
+        ('export.csv', 'CSV', 'Comma-separated values', 'CSV', 'Download .csv'),
+        ('export.json', 'JSON', 'Structured JSON data', 'JSON', 'Download .json'),
     ]
 
     def __init__(self):
@@ -503,14 +503,13 @@ class FirewallRulesGenerator:
             format_count = len(self.EXPORT_CARDS)
 
         cards = []
-        for filename, title, description, icon, badge in self.EXPORT_CARDS:
-            cards.append(f"""
+        for filename, title, description, glyph, badge in self.EXPORT_CARDS:
+            cards.append(f'''
                     <a href="{filename}" download class="export-card">
-                        <div class="export-icon">{icon}</div>
-                        <h3>{title}</h3>
-                        <p>{description}</p>
+                        <span class="export-icon" aria-hidden="true">{glyph}</span>
+                        <span class="export-card-copy"><h3>{title}</h3><p>{description}</p></span>
                         <span class="download-badge">{badge}</span>
-                    </a>""")
+                    </a>''')
         cards_html = "\n".join(cards)
 
         html = f"""<!DOCTYPE html>
@@ -518,105 +517,66 @@ class FirewallRulesGenerator:
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Google IP Monitor - Firewall Rules Export</title>
+    <meta name="theme-color" content="#05060d">
+    <title>Google IP Monitor // Payload Vault</title>
     <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-    <header class="header">
+    <a class="skip-link" href="#exports">Skip to content</a>
+    <div class="ambient-glow glow-a" aria-hidden="true"></div>
+    <div class="ambient-glow glow-b" aria-hidden="true"></div>
+    <div class="scanline-overlay" aria-hidden="true"></div>
+
+    <header class="site-header">
         <div class="header-content">
-            <div class="header-left">
-                <div class="logo">
-                    <span class="logo-icon">🔥</span>
-                    <h1>Firewall Rules Export</h1>
-                </div>
-            </div>
-            <div class="header-right">
-                <a href="../index.html" style="color: var(--accent-blue); text-decoration: none;">← Back to Dashboard</a>
-            </div>
+            <a class="brand" href="../index.html" aria-label="Google IP Monitor home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 32 32" role="img"><path d="M4 8V4h4M28 8V4h-4M4 24v4h4M28 24v4h-4"/><circle cx="16" cy="16" r="5"/><path d="M16 5v4M16 23v4M5 16h4M23 16h4"/></svg>
+                </span>
+                <span class="brand-copy"><strong>NETGRID<span>//</span>EXPORTS</strong><small>payload vault</small></span>
+            </a>
+            <div class="last-update"><a href="../index.html" style="color: var(--cyan); text-decoration: none;">← BACK TO DASHBOARD</a></div>
         </div>
     </header>
 
-    <div class="container">
+    <main class="container" id="exports">
         <div class="content">
-            <div class="stats">
-                <div class="stat-card">
-                    <h3>IPv4 Ranges</h3>
-                    <div class="number">{len(ipv4_prefixes):,}</div>
-                </div>
-                <div class="stat-card">
-                    <h3>IPv6 Ranges</h3>
-                    <div class="number">{len(ipv6_prefixes):,}</div>
-                </div>
-                <div class="stat-card">
-                    <h3>Export Formats</h3>
-                    <div class="number">{format_count}</div>
-                </div>
+            <div class="section-header">
+                <div><span class="section-kicker">// payload vault</span><h2>Firewall rule exports</h2></div>
+                <span class="badge">{format_count} formats</span>
             </div>
 
-            <div class="changes-section">
+            <div class="stats">
+                <article class="stat-card current">
+                    <div class="stat-card-top"><span class="stat-icon" aria-hidden="true">V4</span><span>Protocol</span></div>
+                    <h3>IPv4 ranges</h3>
+                    <div class="number">{len(ipv4_prefixes):,}</div>
+                    <p>active prefixes</p>
+                </article>
+                <article class="stat-card ipv6-card">
+                    <div class="stat-card-top"><span class="stat-icon" aria-hidden="true">V6</span><span>Protocol</span></div>
+                    <h3>IPv6 ranges</h3>
+                    <div class="number">{len(ipv6_prefixes):,}</div>
+                    <p>active prefixes</p>
+                </article>
+                <article class="stat-card">
+                    <div class="stat-card-top"><span class="stat-icon" aria-hidden="true">OUT</span><span>Vault</span></div>
+                    <h3>Export formats</h3>
+                    <div class="number">{format_count}</div>
+                    <p>ready to deploy</p>
+                </article>
+            </div>
+
+            <div class="changes-section" style="margin-top: 36px;">
                 <div class="section-header">
-                    <h2>Available Export Formats</h2>
+                    <div><span class="section-kicker">// select payload</span><h2>Available export formats</h2></div>
                 </div>
 
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 16px;">{cards_html}
+                <div class="export-grid">{cards_html}
                 </div>
             </div>
         </div>
-    </div>
-
-    <style>
-        .export-card {{
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 12px;
-            padding: 24px;
-            text-decoration: none;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            transition: all 0.2s ease;
-            cursor: pointer;
-        }}
-
-        .export-card:hover {{
-            background-color: var(--bg-tertiary);
-            border-color: var(--accent-blue);
-            transform: translateY(-4px);
-            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
-        }}
-
-        .export-icon {{
-            font-size: 48px;
-            margin-bottom: 12px;
-        }}
-
-        .export-card h3 {{
-            color: var(--text-primary);
-            font-size: 18px;
-            font-weight: 500;
-            margin-bottom: 8px;
-        }}
-
-        .export-card p {{
-            color: var(--text-secondary);
-            font-size: 14px;
-            margin-bottom: 16px;
-        }}
-
-        .download-badge {{
-            background-color: var(--accent-blue);
-            color: var(--bg-primary);
-            padding: 8px 16px;
-            border-radius: 20px;
-            font-size: 12px;
-            font-weight: 500;
-        }}
-
-        .export-card:hover .download-badge {{
-            background-color: var(--accent-green);
-        }}
-    </style>
+    </main>
 </body>
 </html>"""
 

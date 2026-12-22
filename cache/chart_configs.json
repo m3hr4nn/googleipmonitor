@@ -189,14 +189,14 @@
             1310,
             1310
           ],
-          "borderColor": "#8da7ff",
-          "backgroundColor": "#8da7ff20",
+          "borderColor": "#00f0ff",
+          "backgroundColor": "#00f0ff20",
           "borderWidth": 2,
           "tension": 0.4,
           "fill": true,
           "pointRadius": 3,
           "pointHoverRadius": 6,
-          "pointBackgroundColor": "#8da7ff"
+          "pointBackgroundColor": "#00f0ff"
         },
         {
           "label": "IPv4 Ranges",
@@ -292,14 +292,14 @@
             1199,
             1199
           ],
-          "borderColor": "#7fe0b0",
-          "backgroundColor": "#7fe0b020",
+          "borderColor": "#3dff9a",
+          "backgroundColor": "#3dff9a20",
           "borderWidth": 2,
           "tension": 0.4,
           "fill": true,
           "pointRadius": 2,
           "pointHoverRadius": 5,
-          "pointBackgroundColor": "#7fe0b0"
+          "pointBackgroundColor": "#3dff9a"
         },
         {
           "label": "IPv6 Ranges",
@@ -395,37 +395,40 @@
             111,
             111
           ],
-          "borderColor": "#c7a6ff",
-          "backgroundColor": "#c7a6ff20",
+          "borderColor": "#ff3bd4",
+          "backgroundColor": "#ff3bd420",
           "borderWidth": 2,
           "tension": 0.4,
           "fill": true,
           "pointRadius": 2,
           "pointHoverRadius": 5,
-          "pointBackgroundColor": "#c7a6ff"
+          "pointBackgroundColor": "#ff3bd4"
         }
       ]
     },
     "options": {
       "responsive": true,
       "maintainAspectRatio": false,
+      "font": {
+        "family": "'JetBrains Mono', monospace"
+      },
       "plugins": {
         "legend": {
           "labels": {
-            "color": "#f3f5ff",
+            "color": "#e8f6ff",
             "font": {
-              "family": "'Manrope', sans-serif",
-              "size": 12
+              "family": "'JetBrains Mono', monospace",
+              "size": 11
             },
             "padding": 15,
             "usePointStyle": true
           }
         },
         "tooltip": {
-          "backgroundColor": "#1b2441",
-          "titleColor": "#f3f5ff",
-          "bodyColor": "#9ca6c4",
-          "borderColor": "#46527a",
+          "backgroundColor": "#0e1830",
+          "titleColor": "#e8f6ff",
+          "bodyColor": "#93a9c4",
+          "borderColor": "#00f0ff66",
           "borderWidth": 1,
           "padding": 12,
           "displayColors": true,
@@ -434,10 +437,11 @@
         "title": {
           "display": true,
           "text": "IP Range Growth Over Time",
-          "color": "#f3f5ff",
+          "color": "#e8f6ff",
           "font": {
-            "size": 16,
-            "weight": "500"
+            "family": "'Orbitron', sans-serif",
+            "size": 14,
+            "weight": 700
           },
           "padding": 20
         }
@@ -449,22 +453,22 @@
       "scales": {
         "x": {
           "grid": {
-            "color": "#46527a55",
+            "color": "#00f0ff1f",
             "drawBorder": false
           },
           "ticks": {
-            "color": "#9ca6c4",
+            "color": "#93a9c4",
             "maxRotation": 45,
             "minRotation": 45
           }
         },
         "y": {
           "grid": {
-            "color": "#46527a55",
+            "color": "#00f0ff1f",
             "drawBorder": false
           },
           "ticks": {
-            "color": "#9ca6c4"
+            "color": "#93a9c4"
           },
           "beginAtZero": false
         }
@@ -541,8 +545,8 @@
             0,
             0
           ],
-          "backgroundColor": "#7fe0b0cc",
-          "borderColor": "#7fe0b0",
+          "backgroundColor": "#3dff9acc",
+          "borderColor": "#3dff9a",
           "borderWidth": 1,
           "borderRadius": 4
         },
@@ -580,8 +584,8 @@
             0,
             0
           ],
-          "backgroundColor": "#ff8d9bcc",
-          "borderColor": "#ff8d9b",
+          "backgroundColor": "#ff4d7dcc",
+          "borderColor": "#ff4d7d",
           "borderWidth": 1,
           "borderRadius": 4
         }
@@ -590,23 +594,26 @@
     "options": {
       "responsive": true,
       "maintainAspectRatio": false,
+      "font": {
+        "family": "'JetBrains Mono', monospace"
+      },
       "plugins": {
         "legend": {
           "labels": {
-            "color": "#f3f5ff",
+            "color": "#e8f6ff",
             "font": {
-              "family": "'Manrope', sans-serif",
-              "size": 12
+              "family": "'JetBrains Mono', monospace",
+              "size": 11
             },
             "padding": 15,
             "usePointStyle": true
           }
         },
         "tooltip": {
-          "backgroundColor": "#1b2441",
-          "titleColor": "#f3f5ff",
-          "bodyColor": "#9ca6c4",
-          "borderColor": "#46527a",
+          "backgroundColor": "#0e1830",
+          "titleColor": "#e8f6ff",
+          "bodyColor": "#93a9c4",
+          "borderColor": "#00f0ff66",
           "borderWidth": 1,
           "padding": 12,
           "displayColors": true,
@@ -615,10 +622,11 @@
         "title": {
           "display": true,
           "text": "Daily IP Range Changes (Last 30 Days)",
-          "color": "#f3f5ff",
+          "color": "#e8f6ff",
           "font": {
-            "size": 16,
-            "weight": "500"
+            "family": "'Orbitron', sans-serif",
+            "size": 14,
+            "weight": 700
           },
           "padding": 20
         }
@@ -633,18 +641,18 @@
             "display": false
           },
           "ticks": {
-            "color": "#9ca6c4",
+            "color": "#93a9c4",
             "maxRotation": 45,
             "minRotation": 45
           }
         },
         "y": {
           "grid": {
-            "color": "#46527a55",
+            "color": "#00f0ff1f",
             "drawBorder": false
           },
           "ticks": {
-            "color": "#9ca6c4"
+            "color": "#93a9c4"
           },
           "beginAtZero": true
         }
@@ -665,12 +673,12 @@
             111
           ],
           "backgroundColor": [
-            "#7fe0b0dd",
-            "#c7a6ffdd"
+            "#3dff9add",
+            "#ff3bd4dd"
           ],
           "borderColor": [
-            "#7fe0b0",
-            "#c7a6ff"
+            "#3dff9a",
+            "#ff3bd4"
           ],
           "borderWidth": 2,
           "hoverOffset": 10
@@ -680,23 +688,26 @@
     "options": {
       "responsive": true,
       "maintainAspectRatio": false,
+      "font": {
+        "family": "'JetBrains Mono', monospace"
+      },
       "plugins": {
         "legend": {
           "labels": {
-            "color": "#f3f5ff",
+            "color": "#e8f6ff",
             "font": {
-              "family": "'Manrope', sans-serif",
-              "size": 12
+              "family": "'JetBrains Mono', monospace",
+              "size": 11
             },
             "padding": 15,
             "usePointStyle": true
           }
         },
         "tooltip": {
-          "backgroundColor": "#1b2441",
-          "titleColor": "#f3f5ff",
-          "bodyColor": "#9ca6c4",
-          "borderColor": "#46527a",
+          "backgroundColor": "#0e1830",
+          "titleColor": "#e8f6ff",
+          "bodyColor": "#93a9c4",
+          "borderColor": "#00f0ff66",
           "borderWidth": 1,
           "padding": 12,
           "displayColors": true,
@@ -707,10 +718,11 @@
         "title": {
           "display": true,
           "text": "IPv4 vs IPv6 Distribution",
-          "color": "#f3f5ff",
+          "color": "#e8f6ff",
           "font": {
-            "size": 16,
-            "weight": "500"
+            "family": "'Orbitron', sans-serif",
+            "size": 14,
+            "weight": 700
           },
           "padding": 20
         }
@@ -723,9 +735,9 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-12-22T04:31:43.083489",
+    "generated_at": "2026-12-22T10:25:07.662545",
     "service": "ChartConfigService",
     "version": "1.1.0",
-    "theme": "glass-dark"
+    "theme": "cyberpunk-neon"
   }
 }

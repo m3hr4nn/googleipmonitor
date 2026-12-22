@@ -3,69 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0b1020">
-    <title>Google IP Monitor · Network intelligence</title>
+    <meta name="theme-color" content="#05060d">
+    <meta name="description" content="Google IP Monitor tracks Google Cloud and public IP range changes with live analytics and firewall rule exports.">
+    <title>Google IP Monitor // NETGRID</title>
     <link rel="stylesheet" href="styles.css">
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 </head>
 <body>
-    <div class="ambient-glow glow-a"></div>
-    <div class="ambient-glow glow-b"></div>
+    <a class="skip-link" href="#overview">Skip to content</a>
+    <div class="ambient-glow glow-a" aria-hidden="true"></div>
+    <div class="ambient-glow glow-b" aria-hidden="true"></div>
+    <div class="scanline-overlay" aria-hidden="true"></div>
 
     <header class="site-header">
         <div class="header-content">
             <a class="brand" href="#overview" aria-label="Google IP Monitor home">
                 <span class="brand-mark" aria-hidden="true">
-                    <svg viewBox="0 0 32 32" role="img"><circle cx="16" cy="16" r="12"></circle><path d="M4 16h24M16 4c3.2 3.3 4.7 7.3 4.7 12S19.2 24.7 16 28c-3.2-3.3-4.7-7.3-4.7-12S12.8 7.3 16 4Z"></path></svg>
+                    <svg viewBox="0 0 32 32" role="img"><path d="M4 8V4h4M28 8V4h-4M4 24v4h4M28 24v4h-4"/><circle cx="16" cy="16" r="5"/><path d="M16 5v4M16 23v4M5 16h4M23 16h4"/></svg>
                 </span>
-                <span class="brand-copy"><strong>Google IP Monitor</strong><small>Network intelligence</small></span>
+                <span class="brand-copy"><strong>NETGRID<span>//</span>GOOGLE_IP</strong><small>network intelligence node</small></span>
             </a>
             <nav class="header-nav" aria-label="Dashboard sections">
-                <a href="#overview">Overview</a>
-                <a href="#analytics">Analytics</a>
-                <a href="#changes">Changes</a>
-                <a href="#exports">Exports</a>
+                <a href="#overview"><span>01</span>Overview</a>
+                <a href="#analytics"><span>02</span>Analytics</a>
+                <a href="#changes"><span>03</span>Changes</a>
+                <a href="#exports"><span>04</span>Exports</a>
             </nav>
-            <div class="last-update"><span class="status-dot" aria-hidden="true"></span><span>Updated 2026-12-22 04:31 UTC</span></div>
+            <div class="last-update" role="status"><span class="status-dot" aria-hidden="true"></span><span>SYNC 2026-12-22 06:55:07 UTC</span></div>
         </div>
     </header>
 
     <main class="page-shell">
         <section class="hero" id="overview">
             <div class="hero-copy">
-                <span class="eyebrow"><span class="eyebrow-pulse"></span> Live network telemetry</span>
-                <h1>Google IP ranges,<br><span>at a glance.</span></h1>
-                <p>Track Google Cloud and public IP infrastructure with a clear, continuously updated view of growth, changes, and ready-to-use firewall rules.</p>
+                <span class="eyebrow"><span class="eyebrow-pulse" aria-hidden="true"></span> live network telemetry // 3h sync</span>
+                <h1>GOOGLE IP<br><span class="glitch" data-text="MONITOR.">MONITOR.</span></h1>
+                <p>Real-time surveillance of Google Cloud and public IP ranges. Detect every addition and removal, trace historical telemetry, and deploy ready-to-fire firewall exports.</p>
                 <div class="hero-actions">
-                    <a class="button button-primary" href="#analytics">Explore analytics <span>↓</span></a>
-                    <a class="button button-secondary" href="#exports">Download rules <span>↗</span></a>
+                    <a class="button button-primary" href="#analytics">Open telemetry <span aria-hidden="true">↓</span></a>
+                    <a class="button button-secondary" href="#exports">Firewall exports <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
             <div class="hero-panel glass-panel">
-                <div class="panel-topline"><span>MONITOR STATUS</span><span class="live-pill"><span class="status-dot"></span>Operational</span></div>
+                <div class="panel-topline"><span>NODE_STATUS // CLOUD+GOOG</span><span class="live-pill"><span class="status-dot" aria-hidden="true"></span>ONLINE</span></div>
                 <div class="signal-visual" aria-hidden="true">
+                    <div class="signal-grid"></div>
                     <div class="signal-ring ring-one"></div>
                     <div class="signal-ring ring-two"></div>
-                    <div class="signal-core"><span>LIVE</span><strong>24/7</strong></div>
+                    <div class="signal-core"><span>SYNC</span><strong>3H</strong></div>
                 </div>
+                <ul class="terminal-readout" aria-label="Monitor status details">
+                    <li><span>sources</span><strong>cloud.json / goog.json</strong></li>
+                    <li><span>last run</span><strong>2026-12-22T06:55:06Z</strong></li>
+                    <li><span>baseline</span><strong>2026-12-22T06:54:55Z</strong></li>
+                    <li><span>stale feed</span><strong>none</strong></li>
+                </ul>
                 <div class="hero-panel-footer">
                     <div><strong>1,310</strong><span>active ranges</span></div>
-                    <div><strong>0</strong><span>changes in view</span></div>
+                    <div><strong>0</strong><span>latest changes</span></div>
                 </div>
             </div>
         </section>
 
         <section class="snapshot-section" aria-labelledby="snapshot-title">
             <div class="section-intro">
-                <div><span class="section-kicker">Latest snapshot</span><h2 id="snapshot-title">A sharper view of the network</h2></div>
-                <p>Comparing <strong>2026-12-22</strong> with <strong>2026-12-21</strong></p>
+                <div><span class="section-kicker">// 01 // snapshot</span><h2 id="snapshot-title">Grid telemetry</h2></div>
+                <p>Comparing <strong>2026-12-22T06:54:55Z</strong> → <strong>2026-12-22T06:55:06Z</strong></p>
             </div>
+
             <div class="stats">
-                <article class="stat-card previous"><div class="stat-card-top"><span class="stat-icon">◷</span><span>Baseline</span></div><h3>Previous snapshot</h3><div class="number">1,310</div><p>2026-12-21</p></article>
-                <article class="stat-card current"><div class="stat-card-top"><span class="stat-icon">◉</span><span class="live-label">Live</span></div><h3>Current ranges</h3><div class="number">1,310</div><p>2026-12-22</p></article>
-                <article class="stat-card change"><div class="stat-card-top"><span class="stat-icon">↗</span><span>Delta</span></div><h3>Net change</h3><div class="number positive">+0</div><p>IP ranges</p></article>
-                <article class="stat-card ipv4-card"><div class="stat-card-top"><span class="stat-icon">4</span><span>Protocol</span></div><h3>IPv4 ranges</h3><div class="number">1,199</div><p>Active prefixes</p></article>
-                <article class="stat-card ipv6-card"><div class="stat-card-top"><span class="stat-icon">6</span><span>Protocol</span></div><h3>IPv6 ranges</h3><div class="number">111</div><p>Active prefixes</p></article>
+                <article class="stat-card previous"><div class="stat-card-top"><span class="stat-icon" aria-hidden="true">B</span><span>Baseline</span></div><h3>Previous snapshot</h3><div class="number">1,310</div><p>2026-12-22T06:54:55Z</p></article>
+                <article class="stat-card current"><div class="stat-card-top"><span class="stat-icon" aria-hidden="true">C</span><span class="live-label">Live</span></div><h3>Current ranges</h3><div class="number">1,310</div><p>2026-12-22T06:55:06Z</p></article>
+                <article class="stat-card change"><div class="stat-card-top"><span class="stat-icon" aria-hidden="true">Δ</span><span>Delta</span></div><h3>Net change</h3><div class="number positive">+0</div><p>last run</p></article>
+                <article class="stat-card ipv4-card"><div class="stat-card-top"><span class="stat-icon" aria-hidden="true">V4</span><span>Protocol</span></div><h3>IPv4 ranges</h3><div class="number">1,199</div><p>active prefixes</p></article>
+                <article class="stat-card ipv6-card"><div class="stat-card-top"><span class="stat-icon" aria-hidden="true">V6</span><span>Protocol</span></div><h3>IPv6 ranges</h3><div class="number">111</div><p>active prefixes</p></article>
             </div>
         </section>
 
@@ -73,17 +84,17 @@
         <section class="charts-section" id="analytics">
             <div class="section-header">
                 <div>
-                    <span class="section-kicker">Trend intelligence</span>
-                    <h2>Historical analytics</h2>
+                    <span class="section-kicker">// 02 // telemetry</span>
+                    <h2>Historical telemetry</h2>
                 </div>
-                <span class="badge">2026-09-24 to 2026-12-22 • 90 data points</span>
+                <span class="badge">2026-09-24 → 2026-12-22 · 90 points</span>
             </div>
 
             <div class="chart-grid">
                 <div class="chart-card full-width">
 
         <div class="chart-container" style="position: relative; height: 400px; margin-bottom: 32px;">
-            <canvas id="lineChart"></canvas>
+            <canvas id="lineChart" role="img" aria-label="Line chart of total, IPv4 and IPv6 IP range counts over time"></canvas>
         </div>
 
         <script>
@@ -284,14 +295,14 @@
                     1310,
                     1310
                 ],
-                "borderColor": "#8da7ff",
-                "backgroundColor": "#8da7ff20",
+                "borderColor": "#00f0ff",
+                "backgroundColor": "#00f0ff20",
                 "borderWidth": 2,
                 "tension": 0.4,
                 "fill": true,
                 "pointRadius": 3,
                 "pointHoverRadius": 6,
-                "pointBackgroundColor": "#8da7ff"
+                "pointBackgroundColor": "#00f0ff"
             },
             {
                 "label": "IPv4 Ranges",
@@ -387,14 +398,14 @@
                     1199,
                     1199
                 ],
-                "borderColor": "#7fe0b0",
-                "backgroundColor": "#7fe0b020",
+                "borderColor": "#3dff9a",
+                "backgroundColor": "#3dff9a20",
                 "borderWidth": 2,
                 "tension": 0.4,
                 "fill": true,
                 "pointRadius": 2,
                 "pointHoverRadius": 5,
-                "pointBackgroundColor": "#7fe0b0"
+                "pointBackgroundColor": "#3dff9a"
             },
             {
                 "label": "IPv6 Ranges",
@@ -490,37 +501,40 @@
                     111,
                     111
                 ],
-                "borderColor": "#c7a6ff",
-                "backgroundColor": "#c7a6ff20",
+                "borderColor": "#ff3bd4",
+                "backgroundColor": "#ff3bd420",
                 "borderWidth": 2,
                 "tension": 0.4,
                 "fill": true,
                 "pointRadius": 2,
                 "pointHoverRadius": 5,
-                "pointBackgroundColor": "#c7a6ff"
+                "pointBackgroundColor": "#ff3bd4"
             }
         ]
     },
     "options": {
         "responsive": true,
         "maintainAspectRatio": false,
+        "font": {
+            "family": "'JetBrains Mono', monospace"
+        },
         "plugins": {
             "legend": {
                 "labels": {
-                    "color": "#f3f5ff",
+                    "color": "#e8f6ff",
                     "font": {
-                        "family": "'Manrope', sans-serif",
-                        "size": 12
+                        "family": "'JetBrains Mono', monospace",
+                        "size": 11
                     },
                     "padding": 15,
                     "usePointStyle": true
                 }
             },
             "tooltip": {
-                "backgroundColor": "#1b2441",
-                "titleColor": "#f3f5ff",
-                "bodyColor": "#9ca6c4",
-                "borderColor": "#46527a",
+                "backgroundColor": "#0e1830",
+                "titleColor": "#e8f6ff",
+                "bodyColor": "#93a9c4",
+                "borderColor": "#00f0ff66",
                 "borderWidth": 1,
                 "padding": 12,
                 "displayColors": true,
@@ -529,10 +543,11 @@
             "title": {
                 "display": true,
                 "text": "IP Range Growth Over Time",
-                "color": "#f3f5ff",
+                "color": "#e8f6ff",
                 "font": {
-                    "size": 16,
-                    "weight": "500"
+                    "family": "'Orbitron', sans-serif",
+                    "size": 14,
+                    "weight": 700
                 },
                 "padding": 20
             }
@@ -544,22 +559,22 @@
         "scales": {
             "x": {
                 "grid": {
-                    "color": "#46527a55",
+                    "color": "#00f0ff1f",
                     "drawBorder": false
                 },
                 "ticks": {
-                    "color": "#9ca6c4",
+                    "color": "#93a9c4",
                     "maxRotation": 45,
                     "minRotation": 45
                 }
             },
             "y": {
                 "grid": {
-                    "color": "#46527a55",
+                    "color": "#00f0ff1f",
                     "drawBorder": false
                 },
                 "ticks": {
-                    "color": "#9ca6c4"
+                    "color": "#93a9c4"
                 },
                 "beginAtZero": false
             }
@@ -577,7 +592,7 @@
                 <div class="chart-card">
 
         <div class="chart-container" style="position: relative; height: 350px; margin-bottom: 32px;">
-            <canvas id="barChart"></canvas>
+            <canvas id="barChart" role="img" aria-label="Bar chart of daily added and removed IP ranges over the last 30 days"></canvas>
         </div>
 
         <script>
@@ -658,8 +673,8 @@
                     0,
                     0
                 ],
-                "backgroundColor": "#7fe0b0cc",
-                "borderColor": "#7fe0b0",
+                "backgroundColor": "#3dff9acc",
+                "borderColor": "#3dff9a",
                 "borderWidth": 1,
                 "borderRadius": 4
             },
@@ -697,8 +712,8 @@
                     0,
                     0
                 ],
-                "backgroundColor": "#ff8d9bcc",
-                "borderColor": "#ff8d9b",
+                "backgroundColor": "#ff4d7dcc",
+                "borderColor": "#ff4d7d",
                 "borderWidth": 1,
                 "borderRadius": 4
             }
@@ -707,23 +722,26 @@
     "options": {
         "responsive": true,
         "maintainAspectRatio": false,
+        "font": {
+            "family": "'JetBrains Mono', monospace"
+        },
         "plugins": {
             "legend": {
                 "labels": {
-                    "color": "#f3f5ff",
+                    "color": "#e8f6ff",
                     "font": {
-                        "family": "'Manrope', sans-serif",
-                        "size": 12
+                        "family": "'JetBrains Mono', monospace",
+                        "size": 11
                     },
                     "padding": 15,
                     "usePointStyle": true
                 }
             },
             "tooltip": {
-                "backgroundColor": "#1b2441",
-                "titleColor": "#f3f5ff",
-                "bodyColor": "#9ca6c4",
-                "borderColor": "#46527a",
+                "backgroundColor": "#0e1830",
+                "titleColor": "#e8f6ff",
+                "bodyColor": "#93a9c4",
+                "borderColor": "#00f0ff66",
                 "borderWidth": 1,
                 "padding": 12,
                 "displayColors": true,
@@ -732,10 +750,11 @@
             "title": {
                 "display": true,
                 "text": "Daily IP Range Changes (Last 30 Days)",
-                "color": "#f3f5ff",
+                "color": "#e8f6ff",
                 "font": {
-                    "size": 16,
-                    "weight": "500"
+                    "family": "'Orbitron', sans-serif",
+                    "size": 14,
+                    "weight": 700
                 },
                 "padding": 20
             }
@@ -750,18 +769,18 @@
                     "display": false
                 },
                 "ticks": {
-                    "color": "#9ca6c4",
+                    "color": "#93a9c4",
                     "maxRotation": 45,
                     "minRotation": 45
                 }
             },
             "y": {
                 "grid": {
-                    "color": "#46527a55",
+                    "color": "#00f0ff1f",
                     "drawBorder": false
                 },
                 "ticks": {
-                    "color": "#9ca6c4"
+                    "color": "#93a9c4"
                 },
                 "beginAtZero": true
             }
@@ -779,7 +798,7 @@
                 <div class="chart-card">
 
         <div class="chart-container" style="position: relative; height: 320px; margin-bottom: 32px;">
-            <canvas id="pieChart"></canvas>
+            <canvas id="pieChart" role="img" aria-label="Doughnut chart of IPv4 versus IPv6 range distribution"></canvas>
         </div>
 
         <script>
@@ -804,12 +823,12 @@
                     111
                 ],
                 "backgroundColor": [
-                    "#7fe0b0dd",
-                    "#c7a6ffdd"
+                    "#3dff9add",
+                    "#ff3bd4dd"
                 ],
                 "borderColor": [
-                    "#7fe0b0",
-                    "#c7a6ff"
+                    "#3dff9a",
+                    "#ff3bd4"
                 ],
                 "borderWidth": 2,
                 "hoverOffset": 10
@@ -819,23 +838,26 @@
     "options": {
         "responsive": true,
         "maintainAspectRatio": false,
+        "font": {
+            "family": "'JetBrains Mono', monospace"
+        },
         "plugins": {
             "legend": {
                 "labels": {
-                    "color": "#f3f5ff",
+                    "color": "#e8f6ff",
                     "font": {
-                        "family": "'Manrope', sans-serif",
-                        "size": 12
+                        "family": "'JetBrains Mono', monospace",
+                        "size": 11
                     },
                     "padding": 15,
                     "usePointStyle": true
                 }
             },
             "tooltip": {
-                "backgroundColor": "#1b2441",
-                "titleColor": "#f3f5ff",
-                "bodyColor": "#9ca6c4",
-                "borderColor": "#46527a",
+                "backgroundColor": "#0e1830",
+                "titleColor": "#e8f6ff",
+                "bodyColor": "#93a9c4",
+                "borderColor": "#00f0ff66",
                 "borderWidth": 1,
                 "padding": 12,
                 "displayColors": true,
@@ -846,10 +868,11 @@
             "title": {
                 "display": true,
                 "text": "IPv4 vs IPv6 Distribution",
-                "color": "#f3f5ff",
+                "color": "#e8f6ff",
                 "font": {
-                    "size": 16,
-                    "weight": "500"
+                    "family": "'Orbitron', sans-serif",
+                    "size": 14,
+                    "weight": 700
                 },
                 "padding": 20
             }
@@ -880,11 +903,11 @@
                     <span class="value">1.36</span>
                 </div>
                 <div class="summary-stat">
-                    <span class="label">Current IPv4</span>
+                    <span class="label">IPv4 Node Count</span>
                     <span class="value">1,199</span>
                 </div>
                 <div class="summary-stat">
-                    <span class="label">Current IPv6</span>
+                    <span class="label">IPv6 Node Count</span>
                     <span class="value">111</span>
                 </div>
             </div>
@@ -892,41 +915,115 @@
 
 
         <section class="changes-section" id="changes">
-            <div class="section-header"><div><span class="section-kicker">Diff monitor</span><h2>What changed?</h2></div><span class="badge">0 total changes</span></div>
+            <div class="section-header"><div><span class="section-kicker">// 03 // diff monitor</span><h2>Latest payload diff</h2></div><span class="badge">0 changes // last run</span></div>
 
                 <div class="no-changes">
-                    <div class="no-changes-icon">✓</div>
+                    <div class="no-changes-icon" aria-hidden="true">OK</div>
                     <div>
-                        <h3>No changes detected</h3>
-                        <p>Google’s published ranges match the previous snapshot.</p>
+                        <h3>No anomalies detected</h3>
+                        <p>Google&rsquo;s published ranges match the previous monitoring run.</p>
                     </div>
                 </div>
         </section>
 
         <section class="exports-section" id="exports">
-            <div class="section-header"><div><span class="section-kicker">Ready for production</span><h2>Firewall rule exports</h2></div><span class="badge">9 formats</span></div>
-            <p class="section-description">Take the latest Google ranges into your existing security workflow.</p>
+            <div class="section-header"><div><span class="section-kicker">// 04 // payload vault</span><h2>Firewall rule exports</h2></div><span class="badge">16 formats</span></div>
+            <p class="section-description">Take the latest Google ranges into your security stack. Every file regenerates on each monitoring run. <a class="inline-link" href="exports/index.html">Open the full export matrix ↗</a></p>
             <div class="export-grid">
-                <a href="exports/iptables.sh" download class="export-card"><span class="export-icon">⌘</span><span class="export-card-copy"><h3>iptables</h3><p>Linux firewall rules</p></span><span class="download-badge">.sh ↗</span></a>
-                <a href="exports/aws-security-group.json" download class="export-card"><span class="export-icon">☁</span><span class="export-card-copy"><h3>AWS Security Group</h3><p>Amazon Web Services</p></span><span class="download-badge">.json ↗</span></a>
-                <a href="exports/azure-nsg.json" download class="export-card"><span class="export-icon">◆</span><span class="export-card-copy"><h3>Azure NSG</h3><p>Microsoft Azure</p></span><span class="download-badge">.json ↗</span></a>
-                <a href="exports/cisco-acl.txt" download class="export-card"><span class="export-icon">◈</span><span class="export-card-copy"><h3>Cisco ACL</h3><p>Cisco IOS access lists</p></span><span class="download-badge">.txt ↗</span></a>
-                <a href="exports/pfsense-alias.txt" download class="export-card"><span class="export-icon">◇</span><span class="export-card-copy"><h3>pfSense</h3><p>Firewall alias</p></span><span class="download-badge">.txt ↗</span></a>
-                <a href="exports/mikrotik.rsc" download class="export-card"><span class="export-icon">⌁</span><span class="export-card-copy"><h3>MikroTik</h3><p>RouterOS script</p></span><span class="download-badge">.rsc ↗</span></a>
-                <a href="exports/plain-text.txt" download class="export-card"><span class="export-icon">≡</span><span class="export-card-copy"><h3>Plain text</h3><p>Simple prefix list</p></span><span class="download-badge">.txt ↗</span></a>
-                <a href="exports/export.csv" download class="export-card"><span class="export-icon">▦</span><span class="export-card-copy"><h3>CSV</h3><p>Spreadsheet compatible</p></span><span class="download-badge">.csv ↗</span></a>
-                <a href="exports/export.json" download class="export-card"><span class="export-icon">{ }</span><span class="export-card-copy"><h3>JSON</h3><p>Structured data</p></span><span class="download-badge">.json ↗</span></a>
+                <a href="exports/iptables.sh" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">>_</span>
+                    <span class="export-card-copy"><h3>iptables + ipset</h3><p>Linux firewall rules · O(1) lookups</p></span>
+                    <span class="download-badge">.sh ↗</span>
+                </a>
+                <a href="exports/nftables.conf" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">{nft}</span>
+                    <span class="export-card-copy"><h3>nftables</h3><p>Linux interval sets and rules</p></span>
+                    <span class="download-badge">.conf ↗</span>
+                </a>
+                <a href="exports/ufw-rules.sh" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">[ufw]</span>
+                    <span class="export-card-copy"><h3>UFW</h3><p>Ubuntu/Debian firewall rules</p></span>
+                    <span class="download-badge">.sh ↗</span>
+                </a>
+                <a href="exports/aws-security-group.json" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">AWS:SG</span>
+                    <span class="export-card-copy"><h3>AWS Security Group</h3><p>Grouped IPv4/IPv6 permissions</p></span>
+                    <span class="download-badge">.json ↗</span>
+                </a>
+                <a href="exports/aws-waf-ipset-v4.json" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">WAF4</span>
+                    <span class="export-card-copy"><h3>AWS WAF IP Set v4</h3><p>WAFv2 IPv4 set · 10k CIDRs</p></span>
+                    <span class="download-badge">.json ↗</span>
+                </a>
+                <a href="exports/aws-waf-ipset-v6.json" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">WAF6</span>
+                    <span class="export-card-copy"><h3>AWS WAF IP Set v6</h3><p>WAFv2 IPv6 set · 10k CIDRs</p></span>
+                    <span class="download-badge">.json ↗</span>
+                </a>
+                <a href="exports/azure-nsg.json" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">AZ:NS</span>
+                    <span class="export-card-copy"><h3>Azure NSG</h3><p>Grouped sourceAddressPrefixes rules</p></span>
+                    <span class="download-badge">.json ↗</span>
+                </a>
+                <a href="exports/cloudflare-list.json" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">CF:IP</span>
+                    <span class="export-card-copy"><h3>Cloudflare IP List</h3><p>Custom list payload for Lists API</p></span>
+                    <span class="download-badge">.json ↗</span>
+                </a>
+                <a href="exports/cisco-acl.txt" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">IOS</span>
+                    <span class="export-card-copy"><h3>Cisco ACL</h3><p>Cisco IOS access lists</p></span>
+                    <span class="download-badge">.txt ↗</span>
+                </a>
+                <a href="exports/pfsense-alias.txt" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">PF</span>
+                    <span class="export-card-copy"><h3>pfSense</h3><p>Firewall alias import</p></span>
+                    <span class="download-badge">.txt ↗</span>
+                </a>
+                <a href="exports/mikrotik.rsc" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">MTK</span>
+                    <span class="export-card-copy"><h3>MikroTik</h3><p>RouterOS address lists</p></span>
+                    <span class="download-badge">.rsc ↗</span>
+                </a>
+                <a href="exports/terraform.tf" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">TF</span>
+                    <span class="export-card-copy"><h3>Terraform</h3><p>CIDR locals for any provider</p></span>
+                    <span class="download-badge">.tf ↗</span>
+                </a>
+                <a href="exports/ansible-playbook.yml" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">ANS</span>
+                    <span class="export-card-copy"><h3>Ansible</h3><p>Deploys an nftables table</p></span>
+                    <span class="download-badge">.yml ↗</span>
+                </a>
+                <a href="exports/plain-text.txt" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">TXT</span>
+                    <span class="export-card-copy"><h3>Plain text</h3><p>Simple prefix list</p></span>
+                    <span class="download-badge">.txt ↗</span>
+                </a>
+                <a href="exports/export.csv" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">CSV</span>
+                    <span class="export-card-copy"><h3>CSV</h3><p>Spreadsheet compatible</p></span>
+                    <span class="download-badge">.csv ↗</span>
+                </a>
+                <a href="exports/export.json" download class="export-card">
+                    <span class="export-icon" aria-hidden="true">JSON</span>
+                    <span class="export-card-copy"><h3>JSON</h3><p>Structured data</p></span>
+                    <span class="download-badge">.json ↗</span>
+                </a>
             </div>
             <div class="analytics-exports">
-                <div class="section-header compact-header"><div><span class="section-kicker">Bring the data with you</span><h2>Historical data exports</h2></div><span class="badge">2 formats</span></div>
+                <div class="section-header compact-header"><div><span class="section-kicker">// raw telemetry</span><h2>Historical data exports</h2></div><span class="badge">2 formats</span></div>
                 <div class="export-grid export-grid-compact">
-                    <a href="exports/charts/historical_metrics.csv" download class="export-card compact"><span class="export-icon">▦</span><span class="export-card-copy"><h3>Historical CSV</h3><p>Excel-compatible trends</p></span><span class="download-badge">.csv ↗</span></a>
-                    <a href="exports/charts/historical_metrics.json" download class="export-card compact"><span class="export-icon">{ }</span><span class="export-card-copy"><h3>Historical JSON</h3><p>API-friendly metrics</p></span><span class="download-badge">.json ↗</span></a>
+                    <a href="exports/charts/historical_metrics.csv" download class="export-card compact"><span class="export-icon" aria-hidden="true">CSV</span><span class="export-card-copy"><h3>Historical CSV</h3><p>Excel-compatible trends</p></span><span class="download-badge">.csv ↗</span></a>
+                    <a href="exports/charts/historical_metrics.json" download class="export-card compact"><span class="export-icon" aria-hidden="true">JSON</span><span class="export-card-copy"><h3>Historical JSON</h3><p>API-friendly metrics</p></span><span class="download-badge">.json ↗</span></a>
                 </div>
             </div>
         </section>
 
-        <footer class="footer"><p>Generated on 2026-12-22 04:31:43 UTC</p><p>Monitoring Google Cloud and Public IP Ranges · <a href="https://github.com/m3hr4nn/googleipmonitor" target="_blank" rel="noopener">View source on GitHub ↗</a></p></footer>
+        <footer class="footer">
+            <p>// GENERATED 2026-12-22 06:55:07 UTC · NODE: GITHUB_PAGES</p>
+            <p>Monitoring Google Cloud and public IP ranges · <a href="https://github.com/m3hr4nn/googleipmonitor" target="_blank" rel="noopener">source on GitHub ↗</a> · <a href="exports/index.html">all exports ↗</a></p>
+        </footer>
     </main>
 </body>
 </html>

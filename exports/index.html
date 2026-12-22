@@ -34,7 +34,7 @@
                 </div>
                 <div class="stat-card">
                     <h3>Export Formats</h3>
-                    <div class="number">9</div>
+                    <div class="number">16</div>
                 </div>
             </div>
 
@@ -42,64 +42,113 @@
                 <div class="section-header">
                     <h2>Available Export Formats</h2>
                 </div>
-                
+
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 16px;">
                     <a href="iptables.sh" download class="export-card">
                         <div class="export-icon">🐧</div>
-                        <h3>iptables</h3>
-                        <p>Linux firewall rules</p>
+                        <h3>iptables + ipset</h3>
+                        <p>Linux firewall rules with O(1) ipset lookups</p>
                         <span class="download-badge">Download .sh</span>
                     </a>
-                    
+
+                    <a href="nftables.conf" download class="export-card">
+                        <div class="export-icon">🐧</div>
+                        <h3>nftables</h3>
+                        <p>Linux nftables sets and rules</p>
+                        <span class="download-badge">Download .conf</span>
+                    </a>
+
+                    <a href="ufw-rules.sh" download class="export-card">
+                        <div class="export-icon">🛡️</div>
+                        <h3>UFW</h3>
+                        <p>Ubuntu/Debian Uncomplicated Firewall rules</p>
+                        <span class="download-badge">Download .sh</span>
+                    </a>
+
                     <a href="aws-security-group.json" download class="export-card">
                         <div class="export-icon">☁️</div>
                         <h3>AWS Security Group</h3>
-                        <p>Amazon Web Services</p>
+                        <p>Amazon Web Services (60-rule default quota applies)</p>
                         <span class="download-badge">Download .json</span>
                     </a>
-                    
+
+                    <a href="aws-waf-ipset-v4.json" download class="export-card">
+                        <div class="export-icon">☁️</div>
+                        <h3>AWS WAF IP Set (IPv4)</h3>
+                        <p>WAFv2 IP set, up to 10,000 CIDRs</p>
+                        <span class="download-badge">Download .json</span>
+                    </a>
+
+                    <a href="aws-waf-ipset-v6.json" download class="export-card">
+                        <div class="export-icon">☁️</div>
+                        <h3>AWS WAF IP Set (IPv6)</h3>
+                        <p>WAFv2 IP set, up to 10,000 CIDRs</p>
+                        <span class="download-badge">Download .json</span>
+                    </a>
+
                     <a href="azure-nsg.json" download class="export-card">
                         <div class="export-icon">🔷</div>
                         <h3>Azure NSG</h3>
-                        <p>Microsoft Azure Network Security Group</p>
+                        <p>Grouped NSG rules using sourceAddressPrefixes</p>
                         <span class="download-badge">Download .json</span>
                     </a>
-                    
+
+                    <a href="cloudflare-list.json" download class="export-card">
+                        <div class="export-icon">🧡</div>
+                        <h3>Cloudflare IP List</h3>
+                        <p>Custom IP list payload for the Lists API</p>
+                        <span class="download-badge">Download .json</span>
+                    </a>
+
                     <a href="cisco-acl.txt" download class="export-card">
                         <div class="export-icon">🌐</div>
                         <h3>Cisco ACL</h3>
                         <p>Cisco IOS access lists</p>
                         <span class="download-badge">Download .txt</span>
                     </a>
-                    
+
                     <a href="pfsense-alias.txt" download class="export-card">
                         <div class="export-icon">🛡️</div>
                         <h3>pfSense</h3>
                         <p>pfSense firewall alias</p>
                         <span class="download-badge">Download .txt</span>
                     </a>
-                    
+
                     <a href="mikrotik.rsc" download class="export-card">
                         <div class="export-icon">🔧</div>
                         <h3>MikroTik</h3>
-                        <p>RouterOS script</p>
+                        <p>RouterOS address-list script</p>
                         <span class="download-badge">Download .rsc</span>
                     </a>
-                    
+
+                    <a href="terraform.tf" download class="export-card">
+                        <div class="export-icon">🏗️</div>
+                        <h3>Terraform</h3>
+                        <p>Reusable locals with IPv4/IPv6 CIDR lists</p>
+                        <span class="download-badge">Download .tf</span>
+                    </a>
+
+                    <a href="ansible-playbook.yml" download class="export-card">
+                        <div class="export-icon">⚙️</div>
+                        <h3>Ansible</h3>
+                        <p>Playbook that deploys an nftables table</p>
+                        <span class="download-badge">Download .yml</span>
+                    </a>
+
                     <a href="plain-text.txt" download class="export-card">
                         <div class="export-icon">📄</div>
                         <h3>Plain Text</h3>
                         <p>Simple text list</p>
                         <span class="download-badge">Download .txt</span>
                     </a>
-                    
+
                     <a href="export.csv" download class="export-card">
                         <div class="export-icon">📊</div>
                         <h3>CSV</h3>
                         <p>Comma-separated values</p>
                         <span class="download-badge">Download .csv</span>
                     </a>
-                    
+
                     <a href="export.json" download class="export-card">
                         <div class="export-icon">📦</div>
                         <h3>JSON</h3>
@@ -110,7 +159,7 @@
             </div>
         </div>
     </div>
-    
+
     <style>
         .export-card {
             background-color: var(--card-bg);
@@ -125,32 +174,32 @@
             transition: all 0.2s ease;
             cursor: pointer;
         }
-        
+
         .export-card:hover {
             background-color: var(--bg-tertiary);
             border-color: var(--accent-blue);
             transform: translateY(-4px);
             box-shadow: 0 8px 16px rgba(0,0,0,0.3);
         }
-        
+
         .export-icon {
             font-size: 48px;
             margin-bottom: 12px;
         }
-        
+
         .export-card h3 {
             color: var(--text-primary);
             font-size: 18px;
             font-weight: 500;
             margin-bottom: 8px;
         }
-        
+
         .export-card p {
             color: var(--text-secondary);
             font-size: 14px;
             margin-bottom: 16px;
         }
-        
+
         .download-badge {
             background-color: var(--accent-blue);
             color: var(--bg-primary);
@@ -159,7 +208,7 @@
             font-size: 12px;
             font-weight: 500;
         }
-        
+
         .export-card:hover .download-badge {
             background-color: var(--accent-green);
         }

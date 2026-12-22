@@ -8,7 +8,7 @@ GitHub Actions runs the pipeline every three hours:
 
 1. `monitor.py` fetches `cloud.json` and `goog.json`, compares them with the latest saved snapshot, and writes `data/YYYY-MM-DD.json`.
 2. `generate_report.py` builds the one-page dashboard and interactive Chart.js analytics.
-3. `generate_firewall_rules.py` creates rules for iptables, AWS, Azure, Cisco, pfSense, MikroTik, plain text, CSV, and JSON.
+3. `generate_firewall_rules.py` creates files for iptables + ipset, nftables, UFW, AWS Security Group, AWS WAF IP sets, Azure NSG, Cloudflare IP List, Cisco, pfSense, MikroTik, Terraform, Ansible, plain text, CSV, and JSON.
 4. Generated data, charts, exports, and dashboard files are committed and published by GitHub Pages.
 
 ## Benefits and uses

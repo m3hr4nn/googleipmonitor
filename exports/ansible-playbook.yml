@@ -1,6 +1,6 @@
 ---
 # Google IP Ranges - Ansible playbook (nftables)
-# Generated: 2026-12-23 00:50:10 UTC
+# Generated: 2026-12-23 09:15:29 UTC
 - name: Allow Google IP ranges via nftables
   hosts: all
   become: true

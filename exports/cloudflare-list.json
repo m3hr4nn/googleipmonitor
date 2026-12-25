@@ -1,7 +1,7 @@
 {
   "name": "google_ip_ranges",
   "kind": "ip",
-  "description": "Google IP ranges - generated 2026-12-25 12:42:58 UTC",
+  "description": "Google IP ranges - generated 2026-12-25 20:17:23 UTC",
   "items": [
     {
       "ip": "104.154.0.0/15",

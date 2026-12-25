@@ -1,5 +1,5 @@
 # Google IP Ranges - Terraform locals
-# Generated: 2026-12-25 03:34:08 UTC
+# Generated: 2026-12-25 12:42:58 UTC
 # Reference local.google_ipv4_cidrs / local.google_ipv6_cidrs from
 # security group, firewall or WAF resources.
 

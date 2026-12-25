@@ -1,6 +1,6 @@
 #!/bin/bash
 # Google IP Ranges - iptables rules backed by ipset
-# Generated: 2026-12-24 22:25:45 UTC
+# Generated: 2026-12-25 03:34:08 UTC
 # Requires: iptables, ip6tables and ipset (apt install ipset / dnf install ipset)
 # ipset keeps the ranges in hash tables so packets are matched in O(1)
 # instead of walking a linear chain of hundreds of iptables rules.

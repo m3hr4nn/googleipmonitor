@@ -1,6 +1,6 @@
 #!/bin/bash
 # Google IP Ranges - UFW rules
-# Generated: 2026-12-27 17:32:46 UTC
+# Generated: 2026-12-27 21:37:11 UTC
 # Note: UFW stores one rule per CIDR, which adds 1310 rules.
 # For large lists prefer the nftables or iptables + ipset export.
 set -euo pipefail
